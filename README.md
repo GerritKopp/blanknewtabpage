@@ -15,10 +15,10 @@ The extension can be added to Chrome via the [Chrome Web Store](https://chrome.g
 To package the extension for the Chrome Web Store:
 
 1. Increment `"version"` in `manifest.json` if publishing an update.
-2. Create a `.zip` archive from the repository root containing only the extension files:
+2. Run the packaging script to verify required files, remove any previous archive, and create `blanknewtabpage.zip`:
 
    ```sh
-   zip -r blanknewtabpage.zip manifest.json blank.html title.js icon*.png _locales -x "*.DS_Store"
+   ./package.sh
    ```
 
 3. Upload `blanknewtabpage.zip` in the [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole) under **Package** → **Upload new package**.
